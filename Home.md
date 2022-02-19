@@ -1,1 +1,1 @@
-Welcome to the easy_perception_deployment wiki!
+Welcome to the **easy_perception_deployment** wiki!
